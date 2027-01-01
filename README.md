@@ -21,4 +21,4 @@ Never commit a backup file here: it contains your real figures.
 
 ## Deploy
 
-Connect this repo in Netlify. Leave the build command empty and the publish directory as `.`. Every push to `main` deploys.
+Hosted free on GitHub Pages: **Settings > Pages > Deploy from a branch > main, / (root)**. Every push to `main` updates the site. `netlify.toml` is only used if the repo is connected to Netlify.

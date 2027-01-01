@@ -516,7 +516,7 @@ $('form').addEventListener('submit',e=>{
     const o={id:id||uid(),n,i:$('ai').value,a:v,log:log.slice(-120)};
     if(setA(w?A.map(q=>q.id===id?o:q):[...A,o]))$('dlg').close();else bad(fail||'Still connecting. Try again in a moment.','fa');return;
   }
-  if(!(a>0))return bad('Enter an amount, such as 224.45','fa');
+  if(!(a>0))return bad('Enter an amount, such as 120.50','fa');
   if(!n&&kind!=='exp')return bad('Give it a name so you can find it','fn');
   if(kind==='goal'){
     const b=$('gb').value.trim()?amt($('gb').value):0,s=$('gs').value,e=$('ge').value;
