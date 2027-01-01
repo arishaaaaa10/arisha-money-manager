@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="icon" href="icons/icon-192.png">
 <meta name="theme-color" content="#ffc4d3"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Money">
-<script src="platform.js"></script>
+<script src="platform.js"></script><script src="lock.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap">
 <style>
@@ -463,6 +463,7 @@ function settings(){
   return`<section><h2>Display theme</h2><p class="s">Pick a colour. Saved on this device.</p><div class="th">${TH.map(([k,n,h,q])=>`<button data-color-pick="${k}" aria-pressed="${pref.color===k}"><i style="--a:${k==='strawberry'?'#ffc4d3':k==='bubblegum'?'#f4719c':`oklch(.87 ${.085*q} ${h})`}">${mini(h,q,k)}</i>${n}</button>`).join('')}</div>
   <h2>Light or dark</h2><div class="seg" role="group" aria-label="Light or dark">${[['auto','Automatic'],['light','Light'],['dark','Dark']].map(([k,n])=>`<button data-mode-pick="${k}" aria-pressed="${pref.mode===k}">${n}</button>`).join('')}</div><br>
   <h2>Text size</h2><div class="seg" role="group" aria-label="Text size">${[['s','Small',14],['m','Medium',16],['l','Large',19]].map(([k,n,z])=>`<button data-size-pick="${k}" aria-pressed="${pref.size===k}" style="font-size:${z}px">${n}</button>`).join('')}</div></section>
+  ${window.ammLock?.section()||''}
   <section><h2>Backup</h2><p class="s">Your data lives only on this device. Save a backup now and then, and use it to move to a new phone.</p><div class="quick"><button class="ghost" id="bsave">Save backup</button><button class="ghost" id="bload">Restore backup</button></div></section>`;
 }
 /* form */

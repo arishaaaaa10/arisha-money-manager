@@ -14,6 +14,7 @@ Never commit a backup file here: it contains your real figures.
 | --- | --- |
 | `index.html` | The whole app |
 | `platform.js` | Saving on the device and downloading files |
+| `lock.js` | Optional PIN screen (a screen lock, not encryption) |
 | `sw.js` | Lets the app open offline |
 | `manifest.webmanifest`, `icons/` | Home Screen name and icon |
 | `vendor/` | jsPDF, used for PDF reports |
